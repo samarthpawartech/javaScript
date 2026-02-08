@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Map Function</title>
+  </head>
+  <body>
+    <script>
+      let a = [1, 2, 3, 4, 5];
+      b = a.map(multiply);
+      c = a.map(square);
+      document.write("Original Array: " + a);
+      document.write("<br>Mapped Array (multiplied by 2): " + b);
+      document.write("<br>Mapped Array (squared): " + c);
+      function multiply(n) {
+        return n * 2;
+      }
+      function square(n) {
+        return n * n;
+      }
+    </script>
+  </body>
+</html>

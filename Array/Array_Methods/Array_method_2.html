@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Array Methods</title>
+  </head>
+  <script>
+    console.log("Array Methods Page Loaded");
+    let n = prompt("Enter a array number:");
+    let a = [];
+    let E = [];
+    let O = [];
+    let ip = 0;
+    for (let i = 0; i < n; i++) {
+      ip = prompt("Enter a number:");
+      a.push(Number(ip));
+    }
+    if (ip % 2 === 0) {
+      E.push(ip);
+    } else {
+      O.push(ip);
+    }
+    console.log("Even numbers:", +E);
+    console.log("Odd numbers:", +O);
+    console.log("All numbers:", +a);
+  </script>
+  <body>
+    <h1>JavaScript Array Methods</h1>
+    <p>Learn about various array methods in JavaScript.</p>
+  </body>
+</html>

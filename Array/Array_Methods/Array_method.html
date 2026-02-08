@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Array Methods</title>
+  </head>
+  <script>
+    // JavaScript code can go here
+    let a = [1, 2, 3, 4, 5, 6, 7];
+    let b = [8, 9, 10];
+    let l = a.length;
+    console.log("Array:", a);
+    console.log("Length:", l);
+    let userInput = prompt("Enter a number to add to the array:");
+    a.push(Number(userInput));
+    console.log("Updated Array:", a);
+    let sum = 0;
+    for (let i = 0; i < l; i++) {
+      sum += a[i];
+    }
+    console.log("Sum:", sum);
+    console.log("to String:", a.toString());
+    console.log("Concat:", a.concat(b));
+  </script>
+  <body>
+    <h1>JavaScript Array Methods</h1>
+    <p>Learn about various array methods in JavaScript.</p>
+  </body>
+</html>

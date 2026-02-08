@@ -1,0 +1,114 @@
+JavaScript
+----------
+22/8/2025 Night 10.15 to 3.30
+
+JavaScript is Developed by Brendan Eich in (1995)
+
+JavaScript is Used To Convert static web page to dynamic.
+
+to run JavaScript google v8 engine. 
+
+client Side-
+
+server Side-
+
+for print :
+console.log("welcome to js");
+document.write("test");
+alert("test");
+
+<script>  --
+            |-- tag used for writing a JavaScript. 
+</script> --
+
+
+what we learn in java script
+1.variable
+2.loops
+3.functions
+4.array
+5.event
+6.dom(document Object Model)
+7.html
+
+how to store data 
+1.let
+let a=
+var a= 
+const pi=3.14
+
+
+variable:
+how store a value
+ for loop
+-----------
+
+for(let i=0;i<=10;i++){
+document. Write("Hello From JavaScript");
+}
+if()
+{
+
+}
+else()
+{
+
+}
+
+String function
+----------------
+
+1. the collection of character is called as String.
+
+2. String Always Written in Double Quotes "".
+
+length → returns number of characters
+
+for example = let str ="Hello_World";
+
+day 29/08/2025
+---------------
+
+day 30/08/2025
+--------------
+shift data add at start and push data add at end.
+shift method remove from start and push method remove at end.
+slice can remove piece from an array.
+
+Map And Filter:
+
+fun()= function is group of code that can be used a reputably when we needed.
+                          or
+block of code.
+
+
+                          function()
+                              |
+                   -----------------------------
+                  |                             |
+               build in                    user defined
+             (by default)
+           
+day 31/08/2025
+
+video= map & filter : 
+filter= filter concept is used to filter under given condition.
+for example= mobile under 20k.
+
+Document Object Model ( D O M )=
+
+--------------------------------------------------------------------------------------------
+
+JavaScript only run in browser because the needed v8 engine only found in any Browser.
+
+rayan dhal is an scintist who created an Nodejs with support of an v8engine + cpp.
+
+
+modules:
+1.user Defined Modules
+
+2.In-Built modules
+
+
+
+

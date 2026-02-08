@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Area of Circle</title>
+  </head>
+  <body>
+    <center>
+      <h1>Area of Circle</h1>
+      <p>Enter the radius of the circle:</p>
+      <input type="number" id="radius" />
+      <button onclick="calculateArea()">Calculate Area</button>
+      <p id="result"></p>
+      <script>
+        function calculateArea() {
+          let radius = document.getElementById("radius").value;
+          let area = Math.PI * radius * radius;
+          document.getElementById("result").innerHTML = "Area: " + area;
+        }
+      </script>
+    </center>
+  </body>
+</html>

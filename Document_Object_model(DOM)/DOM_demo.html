@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>DOM Demo</title>
+  </head>
+  <body>
+    <h1>Welcome to the DOM Demo</h1>
+    <input type="text" id="nameInput" placeholder="Type your name" />
+    <button onclick="displayGreeting()">Submit</button>
+    <p id="greeting"></p>
+
+    <script>
+      function displayGreeting() {
+        var name = document.getElementById("nameInput").value;
+        document.getElementById("greeting").innerHTML = "Hello, " + name + "!";
+      }
+    </script>
+  </body>
+</html>

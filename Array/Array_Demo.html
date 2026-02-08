@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Array Demo</title>
+  </head>
+  <body>
+    <center>
+      <h1>Array Demo</h1>
+      <script>
+        // Creating an array
+        let fruits = ["Apple", "Banana", "Cherry"];
+        document.write(fruits);
+
+        // Creating another array
+        let vegetables = ["Carrot", "Potato", "Tomato"];
+        document.write(vegetables);
+
+        // merging arrays
+        let allItems = fruits.concat(vegetables);
+        document.write(allItems);
+
+        //array
+
+        let a = [1, 2, 3, 4, 5];
+        document.write(a);
+        document.write("<br>");
+        document.write(a.length);
+        for (let i = 0; i < a.length; i++) {
+          document.write(a[i]);
+          document.write("<br>");
+
+          if (a[i] === 3) {
+            cnt++;
+          }
+          let cnt = 0;
+          document.write("Count of 3 is " + cnt);
+        }
+        let cnt = 0;
+        document.write("<br>");
+        document.write("Count of 3 is " + cnt);
+      </script>
+    </center>
+  </body>
+</html>
